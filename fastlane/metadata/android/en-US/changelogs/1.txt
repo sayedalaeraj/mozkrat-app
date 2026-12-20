@@ -1,0 +1,1 @@
+2.1 — first free-software release: offline bundled interface, Arabic library of maths notes, ministry exam models with solutions and explanation videos.

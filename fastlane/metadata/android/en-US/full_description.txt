@@ -1,0 +1,13 @@
+Mozkrat El Tafawok is a free Arabic app for Egyptian maths students, from primary grade 1 to the final secondary year.
+
+What is inside:
+- A library of study notes and summaries for every grade.
+- Ministry model exams, solved and unsolved.
+- Textbook solutions and the weekly ministry assessments, as PDFs that open inside the app.
+- Explanation videos from the teacher's YouTube channel and the latest TikTok videos.
+
+The interface is bundled with the app and works offline; content is downloaded from the official site when you open it. No account, no sign-in, no advertising and no tracking.
+
+Content is prepared by teacher Elsayed Al-Aeraj (السيد الأعرج), maths teacher in Egypt.
+Website: https://sayedalaeraj.github.io/mozkrat/
+Privacy policy: https://sayedalaeraj.github.io/mozkrat/privacy.html
